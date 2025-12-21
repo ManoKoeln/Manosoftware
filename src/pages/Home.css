@@ -183,6 +183,93 @@
   }
 }
 
+/* Hero SVG Animations */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10px, -15px);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-15px, 10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.hero-circle-1 {
+  animation: rotate 30s linear infinite;
+  transform-origin: center;
+}
+
+.hero-circle-2 {
+  animation: rotate 25s linear infinite reverse;
+  transform-origin: center;
+}
+
+.hero-circle-3 {
+  animation: rotate 20s linear infinite;
+  transform-origin: center;
+}
+
+.hero-float-1 {
+  animation: float 4s ease-in-out infinite;
+}
+
+.hero-float-2 {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.hero-float-3 {
+  animation: floatReverse 4.5s ease-in-out infinite;
+}
+
+.hero-float-4 {
+  animation: float 5.5s ease-in-out infinite;
+}
+
+.hero-code {
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.hero-line-1,
+.hero-line-2,
+.hero-line-3 {
+  animation: pulse 4s ease-in-out infinite;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .hero .container {

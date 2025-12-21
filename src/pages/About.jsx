@@ -21,9 +21,7 @@ function About() {
               <h2>Unsere Geschichte</h2>
               <p>
                 ManoSoftware wurde mit der Vision gegründet, Unternehmen durch 
-                maßgeschneiderte Softwarelösungen zu transformieren. Was als kleines 
-                Team von passionierten Entwicklern begann, ist heute ein führender 
-                Partner für digitale Innovation.
+                maßgeschneiderte Softwarelösungen zu transformieren.
               </p>
               <p>
                 Wir glauben daran, dass großartige Software das Ergebnis von technischer 
@@ -79,58 +77,6 @@ function About() {
               <h3>Verantwortung</h3>
               <p>
                 Volle Verantwortung für den Erfolg Ihrer Projekte
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Team */}
-      <section className="team section">
-        <div className="container">
-          <div className="section-title">
-            <h2>Unser Team</h2>
-            <p>Experten mit Leidenschaft für Technologie</p>
-          </div>
-          <div className="team-grid">
-            <div className="team-member">
-              <div className="member-avatar">
-                <div className="avatar-placeholder">MS</div>
-              </div>
-              <h3>Max Schneider</h3>
-              <p className="member-role">CEO & Founder</p>
-              <p className="member-bio">
-                Full-Stack Entwickler mit 10+ Jahren Erfahrung
-              </p>
-            </div>
-            <div className="team-member">
-              <div className="member-avatar">
-                <div className="avatar-placeholder">LM</div>
-              </div>
-              <h3>Lisa Müller</h3>
-              <p className="member-role">CTO</p>
-              <p className="member-bio">
-                Tech Lead spezialisiert auf Cloud Architecture
-              </p>
-            </div>
-            <div className="team-member">
-              <div className="member-avatar">
-                <div className="avatar-placeholder">TK</div>
-              </div>
-              <h3>Thomas Klein</h3>
-              <p className="member-role">Lead Developer</p>
-              <p className="member-bio">
-                Frontend-Experte mit Fokus auf User Experience
-              </p>
-            </div>
-            <div className="team-member">
-              <div className="member-avatar">
-                <div className="avatar-placeholder">SW</div>
-              </div>
-              <h3>Sarah Weber</h3>
-              <p className="member-role">Project Manager</p>
-              <p className="member-bio">
-                Agile Coach und Scrum Master
               </p>
             </div>
           </div>

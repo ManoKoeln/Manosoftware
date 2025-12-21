@@ -135,8 +135,6 @@ function Contact() {
                     <option value="web">Web Development</option>
                     <option value="mobile">Mobile App Development</option>
                     <option value="cloud">Cloud Solutions</option>
-                    <option value="enterprise">Enterprise Software</option>
-                    <option value="consulting">IT Consulting</option>
                     <option value="design">UI/UX Design</option>
                     <option value="other">Sonstiges</option>
                   </select>
@@ -170,9 +168,9 @@ function Contact() {
                 <div className="info-content">
                   <h3>Adresse</h3>
                   <p>
-                    ManoSoftware GmbH<br />
-                    Musterstraße 123<br />
-                    10115 Berlin, Deutschland
+                    ManoSoftware<br />
+                    Sterntalerweg 13<br />
+                    51469 Bergisch Gladbach, Deutschland
                   </p>
                 </div>
               </div>
@@ -193,7 +191,7 @@ function Contact() {
                 <div className="info-content">
                   <h3>Telefon</h3>
                   <p>
-                    <a href="tel:+4930123456789">+49 30 123 456 789</a><br />
+                    <a href="tel:+491758837226">+49 175 8837226</a><br />
                     Mo - Fr: 9:00 - 18:00 Uhr
                   </p>
                 </div>
@@ -238,10 +236,10 @@ function Contact() {
               <circle cx="400" cy="200" r="30" fill="#2563eb" opacity="0.5"/>
               <circle cx="400" cy="200" r="15" fill="#2563eb"/>
               <text x="400" y="280" textAnchor="middle" fill="#1f2937" fontSize="24" fontWeight="bold">
-                ManoSoftware GmbH
+                ManoSoftware
               </text>
               <text x="400" y="310" textAnchor="middle" fill="#6b7280" fontSize="16">
-                Musterstraße 123, 10115 Berlin
+                Sterntalerweg 13, 51469 Bergisch Gladbach
               </text>
             </svg>
           </div>

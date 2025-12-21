@@ -20,20 +20,72 @@ function Home() {
               <Link to="/contact" className="btn btn-primary">
                 Projekt starten
               </Link>
-              <Link to="/portfolio" className="btn btn-secondary">
-                Unsere Projekte
-              </Link>
             </div>
           </div>
           <div className="hero-image">
             <div className="hero-image-placeholder">
-              <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
-                <rect x="50" y="50" width="400" height="300" rx="10" fill="#2563eb" opacity="0.1"/>
-                <rect x="80" y="80" width="150" height="100" rx="5" fill="#2563eb" opacity="0.3"/>
-                <rect x="250" y="80" width="170" height="100" rx="5" fill="#3b82f6" opacity="0.3"/>
-                <rect x="80" y="200" width="340" height="120" rx="5" fill="#1e40af" opacity="0.3"/>
-                <circle cx="150" cy="130" r="20" fill="#2563eb"/>
-                <circle cx="335" cy="130" r="20" fill="#3b82f6"/>
+              <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                {/* Background circles */}
+                <defs>
+                  <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style={{stopColor: '#2563eb', stopOpacity: 0.8}} />
+                    <stop offset="100%" style={{stopColor: '#7c3aed', stopOpacity: 0.8}} />
+                  </linearGradient>
+                  <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style={{stopColor: '#3b82f6', stopOpacity: 0.6}} />
+                    <stop offset="100%" style={{stopColor: '#8b5cf6', stopOpacity: 0.6}} />
+                  </linearGradient>
+                  <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style={{stopColor: '#06b6d4', stopOpacity: 0.5}} />
+                    <stop offset="100%" style={{stopColor: '#3b82f6', stopOpacity: 0.5}} />
+                  </linearGradient>
+                  <filter id="glow">
+                    <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                    <feMerge>
+                      <feMergeNode in="coloredBlur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+                
+                {/* Animated background circles */}
+                <circle cx="300" cy="300" r="200" fill="url(#grad1)" opacity="0.2" className="hero-circle-1"/>
+                <circle cx="300" cy="300" r="150" fill="url(#grad2)" opacity="0.3" className="hero-circle-2"/>
+                <circle cx="300" cy="300" r="100" fill="url(#grad3)" opacity="0.4" className="hero-circle-3"/>
+                
+                {/* Floating elements */}
+                <g className="hero-float-1">
+                  <rect x="120" y="150" width="80" height="80" rx="12" fill="#2563eb" opacity="0.7" filter="url(#glow)"/>
+                  <circle cx="160" cy="190" r="8" fill="#fff" opacity="0.9"/>
+                </g>
+                
+                <g className="hero-float-2">
+                  <rect x="400" y="200" width="100" height="100" rx="15" fill="#7c3aed" opacity="0.7" filter="url(#glow)"/>
+                  <path d="M 425 225 L 475 225 L 450 265 Z" fill="#fff" opacity="0.8"/>
+                </g>
+                
+                <g className="hero-float-3">
+                  <circle cx="200" cy="400" r="40" fill="#06b6d4" opacity="0.7" filter="url(#glow)"/>
+                  <circle cx="200" cy="400" r="20" fill="#fff" opacity="0.6"/>
+                </g>
+                
+                <g className="hero-float-4">
+                  <rect x="420" y="420" width="70" height="70" rx="10" fill="#3b82f6" opacity="0.7" filter="url(#glow)"/>
+                  <rect x="440" y="440" width="30" height="30" rx="5" fill="#fff" opacity="0.8"/>
+                </g>
+                
+                {/* Central code-like elements */}
+                <g className="hero-code">
+                  <rect x="240" y="260" width="120" height="8" rx="4" fill="#2563eb" opacity="0.8"/>
+                  <rect x="240" y="280" width="90" height="8" rx="4" fill="#3b82f6" opacity="0.7"/>
+                  <rect x="240" y="300" width="140" height="8" rx="4" fill="#7c3aed" opacity="0.6"/>
+                  <rect x="240" y="320" width="100" height="8" rx="4" fill="#06b6d4" opacity="0.7"/>
+                </g>
+                
+                {/* Connecting lines */}
+                <line x1="160" y1="230" x2="300" y2="280" stroke="#2563eb" strokeWidth="2" opacity="0.3" className="hero-line-1"/>
+                <line x1="450" y1="250" x2="350" y2="290" stroke="#7c3aed" strokeWidth="2" opacity="0.3" className="hero-line-2"/>
+                <line x1="240" y1="400" x2="300" y2="330" stroke="#06b6d4" strokeWidth="2" opacity="0.3" className="hero-line-3"/>
               </svg>
             </div>
           </div>
@@ -92,22 +144,12 @@ function Home() {
           <div className="services-grid">
             <div className="service-item">
               <h3>Web Development</h3>
-              <p>Moderne, responsive Webanwendungen mit React, Vue und Angular</p>
+              <p>Moderne, responsive Webanwendungen mit React, PHP</p>
               <Link to="/services" className="service-link">Mehr erfahren →</Link>
             </div>
             <div className="service-item">
               <h3>Mobile Apps</h3>
               <p>Native und Cross-Platform Apps für iOS und Android</p>
-              <Link to="/services" className="service-link">Mehr erfahren →</Link>
-            </div>
-            <div className="service-item">
-              <h3>Cloud Solutions</h3>
-              <p>Skalierbare Cloud-Infrastrukturen und Microservices</p>
-              <Link to="/services" className="service-link">Mehr erfahren →</Link>
-            </div>
-            <div className="service-item">
-              <h3>Enterprise Software</h3>
-              <p>Maßgeschneiderte Business-Anwendungen und ERP-Systeme</p>
               <Link to="/services" className="service-link">Mehr erfahren →</Link>
             </div>
           </div>

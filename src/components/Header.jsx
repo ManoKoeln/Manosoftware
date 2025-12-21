@@ -67,15 +67,6 @@ function Header() {
             </li>
             <li>
               <Link 
-                to="/portfolio" 
-                className={`nav-link ${isActive('/portfolio')}`}
-                onClick={closeMenu}
-              >
-                Portfolio
-              </Link>
-            </li>
-            <li>
-              <Link 
                 to="/contact" 
                 className={`nav-link nav-link-button ${isActive('/contact')}`}
                 onClick={closeMenu}

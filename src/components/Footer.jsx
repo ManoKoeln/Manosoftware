@@ -49,7 +49,6 @@ function Footer() {
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">Über Uns</Link></li>
               <li><Link to="/services">Dienstleistungen</Link></li>
-              <li><Link to="/portfolio">Portfolio</Link></li>
               <li><Link to="/contact">Kontakt</Link></li>
             </ul>
           </div>
@@ -61,8 +60,6 @@ function Footer() {
               <li><Link to="/services">Web Development</Link></li>
               <li><Link to="/services">Mobile Apps</Link></li>
               <li><Link to="/services">Cloud Solutions</Link></li>
-              <li><Link to="/services">Enterprise Software</Link></li>
-              <li><Link to="/services">IT Consulting</Link></li>
             </ul>
           </div>
 
@@ -72,8 +69,8 @@ function Footer() {
             <ul className="footer-contact">
               <li>
                 <span className="contact-icon">📍</span>
-                Musterstraße 123<br />
-                10115 Berlin, Deutschland
+                Sterntalerweg 13<br />
+                51469 Bergisch Gladbach, Deutschland
               </li>
               <li>
                 <span className="contact-icon">📧</span>
@@ -81,7 +78,7 @@ function Footer() {
               </li>
               <li>
                 <span className="contact-icon">📞</span>
-                <a href="tel:+4930123456789">+49 30 123 456 789</a>
+                <a href="tel:+491758837226">+49 175 8837226</a>
               </li>
             </ul>
           </div>
@@ -91,14 +88,14 @@ function Footer() {
         <div className="footer-bottom">
           <div className="footer-bottom-content">
             <p className="copyright">
-              © {currentYear} ManoSoftware GmbH. Alle Rechte vorbehalten.
+              © {currentYear} ManoSoftware. Alle Rechte vorbehalten.
             </p>
             <div className="footer-legal">
-              <a href="#">Impressum</a>
+              <Link to="/impressum">Impressum</Link>
               <span className="separator">•</span>
-              <a href="#">Datenschutz</a>
+              <Link to="/datenschutz">Datenschutz</Link>
               <span className="separator">•</span>
-              <a href="#">AGB</a>
+              <Link to="/agb">AGB</Link>
             </div>
           </div>
         </div>
