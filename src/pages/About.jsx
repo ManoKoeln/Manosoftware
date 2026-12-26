@@ -82,30 +82,6 @@ function About() {
           </div>
         </div>
       </section>
-
-      {/* Stats */}
-      <section className="stats section" style={{backgroundColor: 'var(--primary-color)', color: 'white'}}>
-        <div className="container">
-          <div className="stats-grid">
-            <div className="stat-item">
-              <div className="stat-number">150+</div>
-              <div className="stat-label">Projekte</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">50+</div>
-              <div className="stat-label">Zufriedene Kunden</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">8+</div>
-              <div className="stat-label">Jahre Erfahrung</div>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">20+</div>
-              <div className="stat-label">Team-Mitglieder</div>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }
