@@ -14,239 +14,120 @@ function Datenschutz() {
       <section className="legal-content section">
         <div className="container">
           <div className="legal-text">
-            <h2>1. Datenschutz auf einen Blick</h2>
-            
-            <h3>Allgemeine Hinweise</h3>
+            <p>Stand: 26. Dezember 2026</p>
             <p>
-              Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren 
-              personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene 
-              Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. 
-              Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem 
-              Text aufgeführten Datenschutzerklärung.
-            </p>
-
-            <h3>Datenerfassung auf dieser Website</h3>
-            <p>
-              <strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong>
-            </p>
-            <p>
-              Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen 
-              Kontaktdaten können Sie dem Impressum dieser Website entnehmen.
-            </p>
-
-            <p>
-              <strong>Wie erfassen wir Ihre Daten?</strong>
-            </p>
-            <p>
-              Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann 
-              es sich z.B. um Daten handeln, die Sie in ein Kontaktformular eingeben.
-            </p>
-            <p>
-              Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website 
-              durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z.B. 
-              Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser 
-              Daten erfolgt automatisch, sobald Sie diese Website betreten.
-            </p>
-
-            <p>
-              <strong>Wofür nutzen wir Ihre Daten?</strong>
-            </p>
-            <p>
-              Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu 
-              gewährleisten. Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet werden.
-            </p>
-
-            <p>
-              <strong>Welche Rechte haben Sie bezüglich Ihrer Daten?</strong>
-            </p>
-            <p>
-              Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und 
-              Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein 
-              Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine 
-              Einwilligung zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung 
-              jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten 
-              Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. 
-              Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
-            </p>
-
-            <h2>2. Hosting</h2>
-            <p>
-              Wir hosten die Inhalte unserer Website bei folgendem Anbieter:
-            </p>
-            <p>
-              <strong>Externes Hosting</strong>
-            </p>
-            <p>
-              Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website 
-              erfasst werden, werden auf den Servern des Hosters / der Hoster gespeichert. Hierbei 
-              kann es sich v.a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, 
-              Vertragsdaten, Kontaktdaten, Namen, Websitezugriffe und sonstige Daten, die über eine 
-              Website generiert werden, handeln.
-            </p>
-            <p>
-              Das externe Hosting erfolgt zum Zwecke der Vertragserfüllung gegenüber unseren 
-              potenziellen und bestehenden Kunden (Art. 6 Abs. 1 lit. b DSGVO) und im Interesse einer 
-              sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots durch einen 
-              professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO).
-            </p>
-
-            <h2>3. Allgemeine Hinweise und Pflichtinformationen</h2>
-            
-            <h3>Datenschutz</h3>
-            <p>
-              Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir 
-              behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen 
-              Datenschutzvorschriften sowie dieser Datenschutzerklärung.
-            </p>
-            <p>
-              Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben. 
-              Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. 
-              Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben und wofür wir 
-              sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.
-            </p>
-
-            <h3>Hinweis zur verantwortlichen Stelle</h3>
-            <p>
-              Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
-            </p>
-            <p>
-              Matthias Nowack<br />
-              ManoSoftware<br />
-              Sterntalerweg 13<br />
-              51469 Bergisch Gladbach<br />
-              Deutschland
-            </p>
-            <p>
-              Telefon: +49 175 8837226<br />
-              E-Mail: info@manosoftware.de
-            </p>
-            <p>
-              Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder 
-              gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen 
-              Daten (z.B. Namen, E-Mail-Adressen o. Ä.) entscheidet.
-            </p>
-
-            <h3>Speicherdauer</h3>
-            <p>
-              Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt 
-              wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die 
-              Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder 
-              eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern 
-              wir keine anderen rechtlich zulässigen Gründe für die Speicherung Ihrer personenbezogenen 
-              Daten haben (z.B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im 
-              letztgenannten Fall erfolgt die Löschung nach Fortfall dieser Gründe.
-            </p>
-
-            <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
-            <p>
-              Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. 
-              Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit 
-              der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.
-            </p>
-
-            <h3>Beschwerderecht bei der zuständigen Aufsichtsbehörde</h3>
-            <p>
-              Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei 
-              einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen Aufenthalts, 
-              ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes zu. Das Beschwerderecht 
-              besteht unbeschadet anderweitiger verwaltungsrechtlicher oder gerichtlicher Rechtsbehelfe.
-            </p>
-
-            <h3>Recht auf Datenübertragbarkeit</h3>
-            <p>
-              Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung 
-              eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem 
-              gängigen, maschinenlesbaren Format aushändigen zu lassen. Sofern Sie die direkte 
-              Übertragung der Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur, 
-              soweit es technisch machbar ist.
-            </p>
-
-            <h3>Auskunft, Löschung und Berichtigung</h3>
-            <p>
-              Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf 
-              unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft 
-              und Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung 
-              oder Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene 
-              Daten können Sie sich jederzeit an uns wenden.
-            </p>
-
-            <h3>Recht auf Einschränkung der Verarbeitung</h3>
-            <p>
-              Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten 
-              zu verlangen. Hierzu können Sie sich jederzeit an uns wenden. Das Recht auf 
-              Einschränkung der Verarbeitung besteht in folgenden Fällen:
+              Diese Datenschutzerklärung gilt für die Website manosoftware.de. Für unsere Apps gelten
+              eigene Erklärungen:
             </p>
             <ul>
+              <li><a href="/kerze/datenschutz.html">Datenschutzerklärung der App Kerze</a></li>
               <li>
-                Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten personenbezogenen Daten 
-                bestreiten, benötigen wir in der Regel Zeit, um dies zu überprüfen. Für die Dauer 
-                der Prüfung haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer 
-                personenbezogenen Daten zu verlangen.
-              </li>
-              <li>
-                Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtmäßig geschah/geschieht, 
-                können Sie statt der Löschung die Einschränkung der Datenverarbeitung verlangen.
-              </li>
-              <li>
-                Wenn wir Ihre personenbezogenen Daten nicht mehr benötigen, Sie sie jedoch zur 
-                Ausübung, Verteidigung oder Geltendmachung von Rechtsansprüchen benötigen, haben 
-                Sie das Recht, statt der Löschung die Einschränkung der Verarbeitung Ihrer 
-                personenbezogenen Daten zu verlangen.
-              </li>
-              <li>
-                Wenn Sie einen Widerspruch nach Art. 21 Abs. 1 DSGVO eingelegt haben, muss eine 
-                Abwägung zwischen Ihren und unseren Interessen vorgenommen werden. Solange noch nicht 
-                feststeht, wessen Interessen überwiegen, haben Sie das Recht, die Einschränkung der 
-                Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
+                <a href="https://swapmycontact.de/datenschutz.html" target="_blank" rel="noopener noreferrer">
+                  Datenschutzerklärung der App SwapMyContact
+                </a>
               </li>
             </ul>
 
-            <h2>4. Datenerfassung auf dieser Website</h2>
-            
-            <h3>Kontaktformular</h3>
+            <h2>1. Verantwortlicher</h2>
             <p>
-              Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem 
-              Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung 
-              der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben 
-              wir nicht ohne Ihre Einwilligung weiter.
-            </p>
-            <p>
-              Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, 
-              sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung 
-              vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die 
-              Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns 
-              gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 
-              Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.
-            </p>
-            <p>
-              Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns, bis Sie uns zur 
-              Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die 
-              Datenspeicherung entfällt (z.B. nach abgeschlossener Bearbeitung Ihrer Anfrage). 
-              Zwingende gesetzliche Bestimmungen – insbesondere Aufbewahrungsfristen – bleiben 
-              unberührt.
+              Matthias Nowack, ManoSoftware<br />
+              Sterntalerweg 13<br />
+              51469 Bergisch Gladbach, Deutschland<br />
+              Telefon: <a href="tel:+491758837226">+49 175 8837226</a><br />
+              E-Mail: <a href="mailto:info@manosoftware.de">info@manosoftware.de</a>
             </p>
 
-            <h3>Anfrage per E-Mail, Telefon oder Telefax</h3>
+            <h2>2. Hosting und Server-Logfiles</h2>
             <p>
-              Wenn Sie uns per E-Mail, Telefon oder Telefax kontaktieren, wird Ihre Anfrage inklusive 
-              aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der 
-              Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir 
-              nicht ohne Ihre Einwilligung weiter.
+              Diese Website liegt bei der IONOS SE (Montabaur, Deutschland). Beim Aufruf werden
+              technisch notwendige Zugriffsdaten verarbeitet, zum Beispiel IP-Adresse, Datum und
+              Uhrzeit, aufgerufene Seite und Browsertyp. Das ist nötig, um die Website auszuliefern
+              und sicher zu betreiben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, unser
+              berechtigtes Interesse an einer funktionierenden und sicheren Website. IONOS speichert
+              die Server-Logfiles höchstens 8 Wochen.
+            </p>
+
+            <h2>3. Besucherstatistik von IONOS</h2>
+            <p>
+              IONOS wertet für uns die Zugriffsdaten aus den Server-Logfiles aus. So sehen wir zum
+              Beispiel, wie oft welche Seite aufgerufen wird. Ihre IP-Adresse wird dafür direkt nach
+              der Übermittlung anonymisiert und ohne Personenbezug verarbeitet. Dafür wird in Ihrem
+              Browser nichts gespeichert, und es werden keine Cookies oder Zählpixel eingesetzt.
+              Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO, unser berechtigtes Interesse daran, die
+              Nutzung der Website zu verstehen und sie zu verbessern.
+            </p>
+
+            <p>
+              Die Website setzt keine Cookies, speichert keine Daten in Ihrem Browser und bindet keine
+              Werbe- oder Trackingdienste ein.
+            </p>
+
+            <h2>4. Kontakt per E-Mail oder Telefon</h2>
+            <p>
+              Wenn Sie uns kontaktieren, verarbeiten wir Ihre Kontaktdaten und den Inhalt Ihrer
+              Anfrage, um Ihnen zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es
+              um einen Vertrag oder dessen Anbahnung geht. Sonst ist es Art. 6 Abs. 1 lit. f DSGVO,
+              unser berechtigtes Interesse an der Beantwortung von Anfragen. E-Mails werden bei
+              unserem Anbieter IONOS SE gespeichert.
             </p>
             <p>
-              Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, 
-              sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung 
-              vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die 
-              Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns 
-              gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 
-              Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.
+              Unser Kontaktformular überträgt selbst keine Daten. Es öffnet Ihr E-Mail-Programm und
+              übernimmt Ihre Angaben in eine neue Nachricht. Wir erhalten sie erst, wenn Sie diese
+              E-Mail absenden.
             </p>
             <p>
-              Die von Ihnen an uns per Kontaktanfragen übersandten Daten verbleiben bei uns, bis Sie 
-              uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck 
-              für die Datenspeicherung entfällt (z.B. nach abgeschlossener Bearbeitung Ihres 
-              Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere gesetzliche 
-              Aufbewahrungsfristen – bleiben unberührt.
+              Anfragen löschen wir spätestens 6 Monate nach Abschluss, sofern sie nicht zu einem
+              Vertrag gehören und keine gesetzlichen Aufbewahrungspflichten bestehen.
+            </p>
+
+            <h2>5. Links zu anderen Websites</h2>
+            <p>
+              Wir verlinken auf andere Angebote, zum Beispiel auf Google Play und swapmycontact.de.
+              Daten werden dorthin erst übertragen, wenn Sie den Link anklicken. Dann gelten die
+              Datenschutzhinweise des jeweiligen Anbieters.
+            </p>
+
+            <h2>6. Ihre Rechte</h2>
+            <p>Sie haben nach der DSGVO das Recht auf:</p>
+            <ul>
+              <li>Auskunft (Art. 15)</li>
+              <li>Berichtigung (Art. 16)</li>
+              <li>Löschung (Art. 17)</li>
+              <li>Einschränkung der Verarbeitung (Art. 18)</li>
+              <li>Datenübertragbarkeit (Art. 20)</li>
+            </ul>
+            <p>
+              <strong>Widerspruchsrecht (Art. 21 DSGVO):</strong> Verarbeiten wir Daten auf Grundlage
+              von Art. 6 Abs. 1 lit. f DSGVO, können Sie aus Gründen, die sich aus Ihrer besonderen
+              Situation ergeben, jederzeit widersprechen.
+            </p>
+            <p>
+              Für alle Anliegen genügt eine E-Mail an{' '}
+              <a href="mailto:info@manosoftware.de">info@manosoftware.de</a>.
+            </p>
+            <p>
+              Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77
+              DSGVO), zum Beispiel an Ihrem Wohnort. Für uns zuständig ist: Landesbeauftragte für
+              Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2-4,
+              40213 Düsseldorf, <a href="mailto:poststelle@ldi.nrw.de">poststelle@ldi.nrw.de</a>.
+            </p>
+
+            <h2>7. Pflicht zur Bereitstellung</h2>
+            <p>
+              Sie sind weder gesetzlich noch vertraglich verpflichtet, uns Daten mitzuteilen. Ohne
+              Kontaktdaten können wir Ihre Anfrage aber nicht beantworten.
+            </p>
+
+            <h2>8. Automatisierte Entscheidungen</h2>
+            <p>
+              Eine automatisierte Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO)
+              findet nicht statt.
+            </p>
+
+            <h2>9. Änderungen</h2>
+            <p>
+              Wir passen diese Datenschutzerklärung an, wenn sich die Website oder die Rechtslage
+              ändert. Es gilt die jeweils hier veröffentlichte Fassung.
             </p>
           </div>
         </div>

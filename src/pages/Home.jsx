@@ -156,6 +156,59 @@ function Home() {
         </div>
       </section>
 
+      {/* Referenz */}
+      <section className="reference section">
+        <div className="container">
+          <div className="section-title">
+            <h2>Referenz</h2>
+            <p>Eine App aus unserer eigenen Entwicklung</p>
+          </div>
+          <div className="reference-card">
+            <img
+              className="reference-screenshot"
+              src="/referenzen/swapmycontact-app.jpg"
+              alt="Startbildschirm der App SwapMyContact mit einem QR-Code für das Profil „Firma“"
+              width="506"
+              height="1100"
+              loading="lazy"
+            />
+            <div className="reference-content">
+              <div className="reference-heading">
+                <img src="/referenzen/swapmycontact-icon.png" alt="" width="64" height="64" />
+                <h3>SwapMyContact</h3>
+              </div>
+              <p>
+                Kontaktdaten weitergeben per QR-Code: App öffnen, Handy hinhalten, fertig. Das
+                Gegenüber scannt den Code mit der Kamera und speichert den Kontakt direkt im Adressbuch.
+              </p>
+              <ul>
+                <li>Sie bestimmen, welche Angaben im QR-Code stehen</li>
+                <li>Profildaten bleiben auf dem Gerät, ohne Benutzerkonto</li>
+                <li>Mehrere Profile mit Premium, zum Beispiel für Beruf, Privates und Verein</li>
+              </ul>
+              <div className="reference-links">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.businesscard2025.swapcontactnew"
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Bei Google Play ansehen
+                </a>
+                <a
+                  href="https://swapmycontact.de/"
+                  className="btn btn-secondary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Zur Website
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="cta section">
         <div className="container">

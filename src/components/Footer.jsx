@@ -96,6 +96,8 @@ function Footer() {
               <Link to="/datenschutz">Datenschutz</Link>
               <span className="separator">•</span>
               <Link to="/agb">AGB</Link>
+              <span className="separator">•</span>
+              <Link to="/nutzungsbedingungen">Nutzungsbedingungen</Link>
             </div>
           </div>
         </div>

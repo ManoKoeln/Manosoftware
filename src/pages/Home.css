@@ -125,6 +125,54 @@
   color: var(--secondary-color);
 }
 
+/* Referenz */
+.reference-card {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 4rem;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.reference-screenshot {
+  width: 100%;
+  height: auto;
+  border: 6px solid var(--text-dark);
+  border-radius: 2rem;
+}
+
+.reference-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.reference-heading img {
+  border: 1px solid var(--border-color);
+  border-radius: 0.875rem;
+}
+
+.reference-heading h3 {
+  margin-bottom: 0;
+}
+
+.reference-content ul {
+  margin: 0 0 2rem;
+  padding-left: 1.25rem;
+}
+
+.reference-content li {
+  margin-bottom: 0.5rem;
+}
+
+.reference-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
 /* CTA Section */
 .cta {
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
@@ -292,6 +340,16 @@
   .features-grid,
   .services-grid {
     grid-template-columns: 1fr;
+  }
+
+  .reference-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .reference-screenshot {
+    max-width: 220px;
+    margin: 0 auto;
   }
 
   .hero-buttons {

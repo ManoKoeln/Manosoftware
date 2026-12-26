@@ -1,0 +1,5 @@
+npm run build
+
+localen Server starten:
+npm run build
+npm run dev

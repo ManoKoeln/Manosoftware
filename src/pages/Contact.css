@@ -83,29 +83,14 @@
   margin-top: 0.5rem;
 }
 
-.success-message {
-  background-color: #d1fae5;
-  color: #065f46;
-  padding: 1rem 1.5rem;
-  border-radius: 0.5rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1.5rem;
-  border: 2px solid #10b981;
+.mail-hint {
+  margin: 1rem 0 0;
+  color: var(--text-dark);
 }
 
-.success-icon {
-  width: 30px;
-  height: 30px;
-  background-color: #10b981;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 1.25rem;
+.mail-hint a {
+  color: var(--primary-color);
+  text-decoration: underline;
 }
 
 /* Contact Info */

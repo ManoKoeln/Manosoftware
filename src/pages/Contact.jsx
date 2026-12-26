@@ -22,22 +22,21 @@ function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    // Hier würde normalerweise die Formular-Daten an ein Backend gesendet
-    console.log('Form submitted:', formData)
+    const serviceSelect = e.target.elements.service
+    const service = formData.service && serviceSelect.options[serviceSelect.selectedIndex].text
+    const lines = [
+      `Name: ${formData.name}`,
+      `E-Mail: ${formData.email}`,
+      formData.company && `Unternehmen: ${formData.company}`,
+      formData.phone && `Telefon: ${formData.phone}`,
+      service && `Interessiert an: ${service}`
+    ].filter(Boolean)
+    const body = `${lines.join('\n')}\n\n${formData.message}`.replace(/\r?\n/g, '\r\n')
+    const subject = `Anfrage von ${formData.name}`
+
+    window.location.href =
+      `mailto:info@manosoftware.de?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
     setSubmitted(true)
-    
-    // Reset nach 3 Sekunden
-    setTimeout(() => {
-      setSubmitted(false)
-      setFormData({
-        name: '',
-        email: '',
-        company: '',
-        phone: '',
-        service: '',
-        message: ''
-      })
-    }, 3000)
   }
 
   return (
@@ -60,16 +59,10 @@ function Contact() {
             <div className="contact-form-wrapper">
               <h2>Schreiben Sie uns</h2>
               <p className="form-intro">
-                Füllen Sie das Formular aus und wir melden uns innerhalb von 24 Stunden bei Ihnen.
+                Füllen Sie das Formular aus. Beim Absenden öffnet sich Ihr E-Mail-Programm mit der
+                fertigen Nachricht. Wir melden uns innerhalb von 24 Stunden bei Ihnen.
               </p>
               
-              {submitted && (
-                <div className="success-message">
-                  <span className="success-icon">✓</span>
-                  Vielen Dank für Ihre Nachricht! Wir melden uns bald bei Ihnen.
-                </div>
-              )}
-
               <form onSubmit={handleSubmit} className="contact-form">
                 <div className="form-group">
                   <label htmlFor="name">Name *</label>
@@ -154,8 +147,16 @@ function Contact() {
                 </div>
 
                 <button type="submit" className="btn btn-primary submit-btn">
-                  Nachricht senden
+                  Im E-Mail-Programm öffnen
                 </button>
+
+                {submitted && (
+                  <p className="mail-hint" role="status">
+                    Bitte senden Sie die Nachricht jetzt in Ihrem E-Mail-Programm ab. Hat sich keines
+                    geöffnet? Dann schreiben Sie uns direkt an{' '}
+                    <a href="mailto:info@manosoftware.de">info@manosoftware.de</a>.
+                  </p>
+                )}
               </form>
             </div>
 
@@ -194,31 +195,6 @@ function Contact() {
                     <a href="tel:+491758837226">+49 175 8837226</a><br />
                     Mo - Fr: 9:00 - 18:00 Uhr
                   </p>
-                </div>
-              </div>
-
-              <div className="info-block">
-                <div className="info-icon">💬</div>
-                <div className="info-content">
-                  <h3>Social Media</h3>
-                  <div className="social-links">
-                    <a href="#" className="social-link">LinkedIn</a>
-                    <a href="#" className="social-link">Twitter</a>
-                    <a href="#" className="social-link">GitHub</a>
-                    <a href="#" className="social-link">Facebook</a>
-                  </div>
-                </div>
-              </div>
-
-              <div className="business-hours">
-                <h3>Öffnungszeiten</h3>
-                <div className="hours-grid">
-                  <span>Montag - Freitag:</span>
-                  <span>9:00 - 18:00</span>
-                  <span>Samstag:</span>
-                  <span>Nach Vereinbarung</span>
-                  <span>Sonntag:</span>
-                  <span>Geschlossen</span>
                 </div>
               </div>
             </div>
