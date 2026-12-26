@@ -144,52 +144,6 @@
   text-decoration: underline;
 }
 
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-.social-link {
-  padding: 0.5rem 1rem;
-  background-color: var(--primary-color);
-  color: white;
-  border-radius: 0.375rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition: var(--transition);
-}
-
-.social-link:hover {
-  background-color: var(--secondary-color);
-  transform: translateY(-2px);
-}
-
-.business-hours {
-  margin-top: 2rem;
-  padding: 1.5rem;
-  background: var(--bg-light);
-  border-radius: 0.75rem;
-}
-
-.business-hours h3 {
-  color: var(--text-dark);
-  margin-bottom: 1rem;
-}
-
-.hours-grid {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.75rem 1.5rem;
-  color: var(--text-light);
-  font-size: 0.95rem;
-}
-
-.hours-grid span:nth-child(odd) {
-  font-weight: 600;
-  color: var(--text-dark);
-}
-
 /* Map Section */
 .map-section {
   margin-top: 5rem;
